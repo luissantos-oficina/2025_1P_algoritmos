@@ -49,12 +49,29 @@ programa {
             // verificar se ganhou !!
             se (grelha[0] == grelha[1] e grelha[1]==grelha[2]) {
               alguemGanhou = verdadeiro
+            } senao se (grelha[3] == grelha[4] e grelha[4]==grelha[5]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[6] == grelha[7] e grelha[7]==grelha[8]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[0] == grelha[3] e grelha[3]==grelha[6]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[1] == grelha[4] e grelha[4]==grelha[7]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[2] == grelha[5] e grelha[5]==grelha[8]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[0] == grelha[4] e grelha[4]==grelha[8]) {
+              alguemGanhou = verdadeiro
+            } senao se (grelha[2] == grelha[4] e grelha[4]==grelha[6]) {
+              alguemGanhou = verdadeiro
+            } senao {
+              tabuleiroCheio = verdadeiro
+              para(inteiro x=0; x<numGrelha; x++) {
+                se (grelha[x] == t.inteiro_para_caracter(x)) {
+                  tabuleiroCheio = falso
+                }
+              }
             }
-            // se jogou .. verificar se ganhou ... 
-            //                       se não ganhou .. ~
-            //                              verificar se o tabuleiro esta cheio
-            //                              se nao esta cheio .. mudar o jogador
-            
+
             se (alguemGanhou ou tabuleiroCheio) {
               jogoTerminou = verdadeiro
             }  senao {
@@ -67,14 +84,18 @@ programa {
             }
 
           }
-          
  
         }
       }
 
     } enquanto (jogoTerminou == falso)
 
-    escreva("Parabens Jogador ", jogadorAtual)
+    se (alguemGanhou) {
+      escreva("Parabens Jogador ", jogadorAtual)
+    } senao {
+      escreva("Terminou empatado .. bando de cruzeiros ")
+    }
+    
 
   }
 }
