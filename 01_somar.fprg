@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="luissantos"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-17 01:00:02 "/>
+        <attribute name="created" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMTc7IjEyOjEyOjQ1ICI7Mjc2NQ=="/>
+        <attribute name="edited" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMTc7IjAxOjAwOjAyICI7MTsyODYx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X, Y, RES" type="Integer" array="False" size=""/>
+            <output expression="&quot;Escreve um n&#250;mero&quot;" newline="True"/>
+            <input variable="X"/>
+            <output expression="&quot;Escreva outro n&#250;mero&quot;" newline="True"/>
+            <input variable="Y"/>
+            <assign variable="RES" expression="X + Y"/>
+            <output expression="&quot;a soma dos dois n&#250;meros &#233; = &quot; &amp; RES" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

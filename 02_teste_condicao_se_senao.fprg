@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="luissantos"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 01:02:43 "/>
+        <attribute name="created" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMjQ7IjExOjI3OjM4ICI7Mjc3MA=="/>
+        <attribute name="edited" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMjQ7IjAxOjAyOjQzICI7MTsyODY2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X, Y, RES" type="Integer" array="False" size=""/>
+            <output expression="&quot;Escreve um n&#250;mero&quot;" newline="True"/>
+            <input variable="X"/>
+            <output expression="&quot;Escreve outro n&#250;mero&quot;" newline="True"/>
+            <input variable="Y"/>
+            <if expression="X &gt; Y">
+                <then>
+                    <assign variable="RES" expression="X - Y"/>
+                </then>
+                <else>
+                    <assign variable="RES" expression="Y - X"/>
+                </else>
+            </if>
+            <output expression="&quot;O resultado &#233; = &quot;&amp;RES" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

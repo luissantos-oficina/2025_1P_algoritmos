@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="luissantos"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-25 10:43:18 "/>
+        <attribute name="created" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMjU7IjA5OjA5OjIyICI7Mjc3MQ=="/>
+        <attribute name="edited" value="bHVpc3NhbnRvcztJTkZfMS0yOzIwMjUtMDktMjU7IjEwOjQzOjE4ICI7MTsyODc0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <declare name="localidade, genero, nome, mensagem" type="String" array="False" size=""/>
+            <output expression="&quot;Me informe seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Agora sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <output expression="&quot;Agora me diga sua localidade&quot;" newline="True"/>
+            <input variable="localidade"/>
+            <output expression="&quot;Digite seu g&#233;nero ( M / F) &quot;" newline="True"/>
+            <input variable="genero"/>
+            <if expression="genero = &quot;M&quot;">
+                <then>
+                    <assign variable="mensagem" expression="&quot;Caro Sr.&quot;"/>
+                </then>
+                <else>
+                    <assign variable="mensagem" expression="&quot;Cara Sra.&quot;"/>
+                </else>
+            </if>
+            <assign variable="mensagem" expression="mensagem &amp; &quot; &quot; &amp; nome"/>
+            <if expression="idade &gt;= 18">
+                <then>
+                    <assign variable="mensagem" expression="mensagem &amp; &quot; &#233; maior de idade&quot;"/>
+                </then>
+                <else>
+                    <assign variable="mensagem" expression="mensagem &amp; &quot; &#233; menor de idade&quot;"/>
+                </else>
+            </if>
+            <assign variable="mensagem" expression="mensagem &amp; &quot; e mora em  &quot;"/>
+            <assign variable="mensagem" expression="mensagem &amp;  localidade"/>
+            <output expression="mensagem" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
